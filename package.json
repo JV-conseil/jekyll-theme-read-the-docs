@@ -6,7 +6,7 @@
   "dependencies": {
     "@primer/css": "15.2.0",
     "cross-spawn": "^7.0.6",
-    "dompurify": "^3.4.18",
+    "dompurify": "^3.5.1",
     "font-awesome": "^4.7.0",
     "glob": "^14.0.6",
     "jquery": "^4.1.0",
